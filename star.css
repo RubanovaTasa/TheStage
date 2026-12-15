@@ -1,0 +1,42 @@
+body {
+  position: relative;
+}
+
+.bg-stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: clip;
+}
+
+.star {
+  position: absolute;
+  top: -550px;
+  height: auto;
+  animation: fall-stars linear infinite;
+}
+
+.star-1  { left: -6%;  width: 500px; animation-duration: 58s; animation-delay: -4s;  }
+.star-2  { left: 74%;  width: 440px; animation-duration: 50s; animation-delay: -22s; }
+.star-3  { left: 36%;  width: 280px; animation-duration: 42s; animation-delay: -10s; }
+.star-4  { left: 54%;  width: 370px; animation-duration: 52s; animation-delay: -34s; }
+.star-5  { left: 12%;  width: 230px; animation-duration: 38s; animation-delay: -16s; }
+.star-6  { left: 45%;  width: 210px; animation-duration: 34s; animation-delay: -26s; }
+.star-7  { left: 82%;  width: 320px; animation-duration: 46s; animation-delay: -8s;  }
+.star-8  { left: 22%;  width: 350px; animation-duration: 48s; animation-delay: -38s; }
+.star-9  { left: 64%;  width: 210px; animation-duration: 36s; animation-delay: -18s; }
+.star-10 { left: 2%;   width: 290px; animation-duration: 44s; animation-delay: -28s; }
+.star-11 { left: 48%;  width: 500px; animation-duration: 56s; animation-delay: -46s; }
+.star-12 { left: 86%;  width: 200px; animation-duration: 32s; animation-delay: -12s; }
+
+@keyframes fall-stars {
+  0% {
+    top: -550px;
+    transform: rotate(0deg);
+  }
+  100% {
+    top: 100%;
+    transform: rotate(120deg);
+  }
+}

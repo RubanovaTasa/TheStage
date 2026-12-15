@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — THE STAGE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="star.css">
+  <link rel="stylesheet" href="buttons.css">
+  <link rel="stylesheet" href="contacts.css">
+  <script src="stars.js" defer></script>
+</head>
+<body>
+
+  <div class="bg-stars" aria-hidden="true">
+    <img src="img/Star.png" alt="" class="star star-1">
+    <img src="img/Star.png" alt="" class="star star-2">
+    <img src="img/Star.png" alt="" class="star star-3">
+    <img src="img/Star.png" alt="" class="star star-4">
+    <img src="img/Star.png" alt="" class="star star-5">
+    <img src="img/Star.png" alt="" class="star star-6">
+    <img src="img/Star.png" alt="" class="star star-7">
+    <img src="img/Star.png" alt="" class="star star-8">
+    <img src="img/Star.png" alt="" class="star star-9">
+    <img src="img/Star.png" alt="" class="star star-10">
+    <img src="img/Star.png" alt="" class="star star-11">
+    <img src="img/Star.png" alt="" class="star star-12">
+  </div>
+
+
+  <header class="header">
+    <nav class="navbar navbar-expand-lg w-100">
+      <div class="container">
+        <a href="index.html" class="navbar-brand logo">THE STAGE</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <div class="navbar-nav mx-auto align-items-lg-center gap-3 gap-lg-4 mt-3 mt-lg-0">
+            <a href="index.html#promo" class="nav-link">НАПРАВЛЕНИЯ</a>
+            <a href="subscriptions.html" class="nav-link">АБОНЕМЕНТЫ</a>
+            <a href="#question-form" class="btn">ЗАПИСАТЬСЯ</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="container contacts-section">
+      <h1 class="section-title mb-4">КОНТАКТЫ</h1>
+
+      <div class="row g-4 align-items-start mb-5">
+        <div class="col-12 col-lg-5 d-flex flex-column gap-4">
+          <div class="d-flex flex-column gap-2">
+            <a href="tel:+79969208968" class="contact-link">+79969208968</a>
+            <a href="mailto:thestage@gmail.com" class="contact-link">thestage@gmail.com</a>
+            <p class="contact-address mb-0">ул. Большая морская 18</p>
+          </div>
+
+          <div class="d-flex flex-column gap-3 mt-2">
+            <h2 class="contacts-subtitle mb-0">КАК НАС НАЙТИ?</h2>
+            <div class="d-flex align-items-center gap-3">
+              <a href="#" class="social-badge social-badge--tg" aria-label="Telegram">TG</a>
+              <a href="#" class="social-badge social-badge--vk" aria-label="ВКонтакте">VK</a>
+              <a href="#" class="social-badge social-badge--ig" aria-label="Instagram">IG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-7">
+          <div class="map-box">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25682.68084200648!2d30.320957052941658!3d59.92502174584419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310526f0854f%3A0xdbd92a3587fa4dc4!2z0JHQvtC70YzRiNCw0Y8g0JzQvtGA0YHQutCw0Y8g0YPQuy4sIDE4LCDQodCw0L3QutGCLdCf0LXRgtC10YDQsdGD0YDQsywgMTkxMTg2!5e0!3m2!1sru!2sru!4v1795595549465!5m2!1sru!2sru" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Карта проезда: ул. Большая морская 18"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div id="question-form" class="row justify-content-center mt-5">
+        <div class="col-12 col-md-8 col-lg-5">
+          <div class="text-center mb-4">
+            <h2 class="form-title mb-1">У ВАС ОСТАЛИСЬ ВОПРОСЫ?</h2>
+            <p class="form-subtitle mb-0">задайте его здесь!</p>
+          </div>
+
+          <form id="contactForm" class="d-flex flex-column gap-3">
+            <textarea class="form-control pink-input pink-textarea" rows="5"
+                      placeholder="Введите ваш вопрос" required></textarea>
+
+            <div>
+              <label class="form-label pink-label mb-1">ФИО</label>
+              <input type="text" class="form-control pink-input" placeholder="Ваше ФИО" required>
+            </div>
+
+            <div>
+              <label class="form-label pink-label mb-1">Номер телефона</label>
+              <input type="tel" class="form-control pink-input" placeholder="+7 (999) 000-00-00" required>
+            </div>
+
+            <div>
+              <label class="form-label pink-label mb-1">Ваша почта</label>
+              <input type="email" class="form-control pink-input" placeholder="Ваша почта" required>
+            </div>
+
+            <div class="text-center mt-3">
+              <button type="submit" class="btn">ОТПРАВИТЬ</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="modal fade" id="sentModal" tabindex="-1" role="dialog" aria-labelledby="sentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered stage-modal-dialog">
+      <div class="modal-content stage-modal">
+        <div class="modal-body stage-modal-body">
+          <h2 class="stage-modal-title" id="sentModalLabel">ВОПРОС<br>ОТПРАВЛЕН</h2>
+
+          <p class="stage-modal-text">
+            Спасибо за обращение!<br>
+            Рассмотрим в ближайшее время.<br>
+            При возникновении проблемы обращайтесь на почту с вашим номером заявки.
+          </p>
+
+          <div class="stage-ticket-block">
+            <span class="stage-ticket-label">Номер заявки:</span>
+            <div class="stage-ticket-number" id="ticketNumber">№12345</div>
+          </div>
+
+          <div class="text-center">
+            <button type="button" class="btn" data-bs-dismiss="modal">ВЕРНУТЬСЯ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="footer-logo">THE STAGE</a>
+
+      <div class="footer-info">
+        <a href="contacts.html" class="footer-item">Контакты</a>
+        <a href="#" class="footer-tg">Telegram</a>
+        <span class="footer-item">@2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position: absolute;">
+    <filter id="liquid-glass">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="contacts.js" defer></script>
+</body>
+</html>
