@@ -1,0 +1,139 @@
+.contact-link,
+.contact-address {
+  font-size: 1rem;
+  color: #000000;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.contacts-subtitle {
+  font-family: 'AKONY', sans-serif;
+  font-size: 1.25rem;
+  color: #000000;
+}
+
+.social-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.social-badge--tg { background-color: #2AABEE; }
+.social-badge--vk { background-color: #0077FF; }
+.social-badge--ig { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); }
+
+.map-box {
+  width: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.map-box iframe {
+  display: block;
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+
+.form-title {
+  font-family: 'AKONY', sans-serif;
+  font-size: 1.5rem;
+  color: #000000;
+}
+
+.form-subtitle {
+  font-size: 1rem;
+  color: #000000;
+}
+
+.pink-label {
+  font-size: 0.875rem;
+  color: #000000;
+}
+
+.pink-input {
+  background-color: #FFD6F5;
+  border: 1px solid #FF8AE2;
+  border-radius: 6px;
+  color: #000000;
+}
+
+.pink-input:focus {
+  background-color: #FFE4F8;
+  border-color: #FF00B2;
+  box-shadow: 0 0 0 0.2rem rgba(255, 0, 178, 0.2);
+  color: #000000;
+}
+
+.pink-textarea {
+  border-radius: 12px;
+  resize: vertical;
+}
+
+.modal-backdrop.show {
+  background-color: rgba(45, 28, 86, 0.72);
+  opacity: 1;
+}
+
+.stage-modal-dialog {
+  max-width: 620px;
+}
+
+.stage-modal {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 0;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.stage-modal-body {
+  padding: 48px 56px 42px;
+}
+
+.stage-modal-title {
+  font-family: 'AKONY', sans-serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 28px;
+}
+
+.stage-modal-text {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #111111;
+  margin-bottom: 40px;
+  max-width: 440px;
+}
+
+.stage-ticket-block {
+  margin-bottom: 32px;
+}
+
+.stage-ticket-label {
+  display: block;
+  font-size: 0.8125rem;
+  color: #222222;
+  margin-bottom: 6px;
+  padding-left: 18%;
+}
+
+.stage-ticket-number {
+  font-family: 'AKONY', sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.1;
+  text-align: center;
+  color: #000000;
+}

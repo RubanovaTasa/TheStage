@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <title>THE STAGE</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="star.css">
-  <link rel="stylesheet" href="buttons.css">
-  <script src="stars.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/star.css">
+  <link rel="stylesheet" href="css/buttons.css">
+  <script src="js/stars.js" defer></script>
 </head>
 <body>
 
@@ -168,16 +168,7 @@
   </svg>
 
 
-    <script>
-        const slides = document.querySelectorAll('.promo-slide');
-        const arrows = document.querySelectorAll('.slider-arrow');
-
-        arrows.forEach((arrow) => {
-            arrow.addEventListener('click', () => {
-            slides.forEach((slide) => slide.classList.toggle('active'));
-            });
-        });
-    </script>
+    <script src="js/promo.js"></script>
 
 </body>
 </html>

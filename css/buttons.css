@@ -1,0 +1,58 @@
+.btn {
+  position: relative;
+  display: inline-block;
+  width: 210px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  padding: 10px 0;
+  border-radius: 7px;
+  background-color: #FF00B261; /* 38% непрозрачности */
+
+  /* Искажение фона за кнопкой */
+  backdrop-filter: url(#liquid-glass) saturate(140%);
+  -webkit-backdrop-filter: url(#liquid-glass) saturate(140%);
+
+  box-shadow: 
+    inset 2px 3px 8px #FFFFFF80,
+    inset -2px -2px 8px #FF00B233;
+
+  /* Плавный переход между состояниями */
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.1s ease;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 8px;
+  padding: 1px;
+  background: linear-gradient(180deg, #FFFFFFBF 0%, #FF00B2CC 100%);
+  -webkit-mask: linear-gradient(#fff, #fff) content-box, linear-gradient(#fff, #fff);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  transition: background 0.25s ease;
+}
+
+.btn:hover {
+  background-color: #FF00B2A6; 
+  box-shadow: 
+    inset 2px 3px 8px #FFFFFF99,
+    inset -2px -2px 8px #FF00B266;
+}
+
+.btn:active {
+  background-color: transparent;
+  color: #FF00B2;
+  transform: scale(0.98);
+  box-shadow: 
+    inset 2px 3px 8px #FFFFFF4D,
+    inset -2px -2px 8px #00000026;
+}
+
+.btn:active::before {
+  background: linear-gradient(180deg, #FFFFFFBF 0%, #FFFFFF40 100%);
+}

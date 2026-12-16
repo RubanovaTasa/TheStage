@@ -1,0 +1,66 @@
+.nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.subscriptions {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.subscriptions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 48px 24px;
+}
+
+.sub-card {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto auto;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sub-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.sub-title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.sub-desc {
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: #333333;
+}
+
+.sub-term {
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: #333333;
+  margin-top: 8px;
+}
+
+.sub-price {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #000000;
+}
+
+.sub-btn {
+  width: 100%;
+  max-width: 210px;
+}
+
+.sub-term span {
+  color: rgba(72, 0, 255, 1);
+}
